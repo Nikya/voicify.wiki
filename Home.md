@@ -1,5 +1,5 @@
-# Bienvenue sur l’accueil du Wiki de **Home Voicify** !
-_Welcome to the **Home Voicify** wiki!_
+# Bienvenue sur l’accueil du Wiki de _**Home Voicify**_ !
+Welcome to the **Home Voicify** wiki!
 
 ## Documentation en ligne
 Parcourez les pages ci-contre.
