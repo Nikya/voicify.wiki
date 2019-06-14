@@ -107,17 +107,16 @@ fEcho($msg, $dataZelda);
 
 ```
 ## Resultats produits 
-
-Place holder : Link a dans sa main gauche un bouclier, dans sa main droite une épée et dans son dos un arc.
-Place holder : Avec une épée dans ça main droite et un bouclier dans sa main gauche, Link est prêt à affronter ses ennemis (Il a aussi un arc au cas ou...).
-Place holder : Link a dans sa main gauche une fourchette, dans sa main droite un couteau et dans son dos une serviette.
-Place holder : Avec un couteau dans ça main droite et une fourchette dans sa main gauche, Link est prêt à affronter ses ennemis (Il a aussi une serviette au cas ou...).
-Date & Number : Le jeux "The Legend of Zelda : Breath of the Wild" s'est écoulée à 900000 exemplaires durant son mois de lancement. Il est sortie le 1488499200 au prix de 54.99.
-Date & Number : Le jeux "The Legend of Zelda : Breath of the Wild" s'est écoulée à 900 000 exemplaires durant son mois de lancement. Il est sortie le 03/03/2017 au prix de 54,99 €.
-Date & Time : Journal de votre Nintendo Switch du 06/05/2017. En ce 06eme jour de mai, un samedi. A partir de 08:19:00. Vous avez joué à "The Legend of Zelda : Breath of the Wild"
-Select & Plural : Bonjour cher Link, vous êtes sur la route de la Cité Gerudo. 
-Vous êtes un Voï, vous ne pourrez pas rentrer. 
-Vous devez laisser votre cheval ici, ils ne peuvent pas traverser le désert !
-Select & Plural : Bonjour chère Princess Zelda, vous êtes sur la route de la Cité Gerudo. 
-Vous êtes une Vaï, vous pourrez rentrer. 
-Vous devez laisser vos 3 chevaux ici, ils ne peuvent pas traverser le désert !
+1. Place holder : Link a dans sa main gauche un bouclier, dans sa main droite une épée et dans son dos un arc.
+1. Place holder : Avec une épée dans ça main droite et un bouclier dans sa main gauche, Link est prêt à affronter ses ennemis (Il a aussi un arc au cas ou...).
+1. Place holder : Link a dans sa main gauche une fourchette, dans sa main droite un couteau et dans son dos une serviette.
+1. Place holder : Avec un couteau dans ça main droite et une fourchette dans sa main gauche, Link est prêt à affronter ses ennemis (Il a aussi une serviette au cas ou...).
+1. Date & Number : Le jeux "The Legend of Zelda : Breath of the Wild" s'est écoulée à 900000 exemplaires durant son mois de lancement. Il est sortie le 1488499200 au prix de 54.99.
+1. Date & Number : Le jeux "The Legend of Zelda : Breath of the Wild" s'est écoulée à 900 000 exemplaires durant son mois de lancement. Il est sortie le 03/03/2017 au prix de 54,99 €.
+1. Date & Time : Journal de votre Nintendo Switch du 06/05/2017. En ce 06eme jour de mai, un samedi. A partir de 08:19:00. Vous avez joué à "The Legend of Zelda : Breath of the Wild"
+1. Select & Plural : Bonjour cher Link, vous êtes sur la route de la Cité Gerudo. 
+1. Vous êtes un Voï, vous ne pourrez pas rentrer. 
+1. Vous devez laisser votre cheval ici, ils ne peuvent pas traverser le désert !
+1. Select & Plural : Bonjour chère Princess Zelda, vous êtes sur la route de la Cité Gerudo. 
+1. Vous êtes une Vaï, vous pourrez rentrer. 
+1. Vous devez laisser vos 3 chevaux ici, ils ne peuvent pas traverser le désert !
